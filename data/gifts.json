@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T13:15:30+00:00",
-  "count": 153,
+  "updated_at": "2026-12-30T16:02:48+00:00",
+  "count": 154,
   "gifts": [
     {
       "id": 5167939598143193218,
@@ -1826,6 +1826,30 @@
       },
       "first_seen": "2026-11-07T02:56:48+00:00",
       "last_seen": "2026-11-08T22:05:16+00:00"
+    },
+    {
+      "id": 5884084605446784134,
+      "filename": "gift_5884084605446784134",
+      "tgs": "assets/tgs/gift_5884084605446784134.tgs",
+      "png": "assets/png/gift_5884084605446784134.png",
+      "webp": "assets/webp/gift_5884084605446784134.webp",
+      "svg": "assets/svg/gift_5884084605446784134.svg",
+      "size": 63734,
+      "first_seen": "2026-12-30T16:02:48+00:00",
+      "metadata": {
+        "id": 5884084605446784134,
+        "stars": 50,
+        "availability_remains": null,
+        "availability_total": null,
+        "limited": false,
+        "sold_out": false,
+        "birthday": false,
+        "upgrade_stars": null,
+        "convert_stars": 43,
+        "first_sale_date": null,
+        "last_sale_date": null
+      },
+      "last_seen": "2026-12-30T16:02:48+00:00"
     },
     {
       "id": 5886387158889005864,
